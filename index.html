@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CheatVaultEDU helps students discover study resources, quick notes and micro-copy for SSLC, Plus One, Plus Two, degree and other courses.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#080d1b">
+  <title>CheatVaultEDU | Stay Smart. Score Better.</title>
+  <style>
+    :root {
+      --bg: #080d1b; --panel: #101a2d; --panel2: #0c1425;
+      --text: #eef4ff; --muted: #9ba9c3; --blue: #4b8dff;
+      --cyan: #42d9e8; --violet: #9a79ff; --line: rgba(154,178,220,.15);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text); background:
+      radial-gradient(ellipse at 15% 0%, rgba(64,111,255,.18), transparent 36rem),
+      radial-gradient(ellipse at 90% 18%, rgba(67,217,232,.10), transparent 32rem), var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; backdrop-filter: blur(18px); background: rgba(8,13,27,.82); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:850; letter-spacing:.2px; }
+    .logo { width:38px; height:38px; display:grid; place-items:center; border-radius:12px; color:white; background:linear-gradient(135deg,var(--blue),var(--violet)); box-shadow:0 8px 30px rgba(75,141,255,.28); font-size:19px; }
+    .brand span:last-child { font-size: 17px; }
+    nav { display:flex; align-items:center; gap:26px; color:var(--muted); font-size:14px; }
+    nav a:hover { color:white; }
+    .nav-cta, .button { display:inline-flex; align-items:center; justify-content:center; gap:9px; border-radius:12px; padding:11px 17px; color:white; font-weight:750; background:linear-gradient(110deg,#397cff,#7964ff); box-shadow:0 10px 30px rgba(75,141,255,.2); }
+    .hero { padding:94px 0 72px; text-align:center; }
+    .eyebrow { display:inline-flex; gap:8px; align-items:center; border:1px solid rgba(66,217,232,.25); color:#9deef3; background:rgba(66,217,232,.07); border-radius:999px; padding:7px 13px; font-size:12px; font-weight:750; letter-spacing:1.2px; text-transform:uppercase; }
+    h1 { max-width:850px; margin:22px auto 18px; font-size:clamp(42px,7vw,76px); line-height:1.04; letter-spacing:-3.5px; }
+    h1 .gradient { background:linear-gradient(100deg,#77aaff,#56e0e8 48%,#b59aff); -webkit-background-clip:text; background-clip:text; color:transparent; }
+    .hero p { max-width:650px; margin:0 auto 30px; color:var(--muted); font-size:18px; }
+    .hero-actions { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .button.secondary { background:rgba(255,255,255,.045); border:1px solid var(--line); box-shadow:none; color:#dce8ff; }
+    .micro-note { margin-top:22px; font-size:12px; color:#71819e; }
+    section { padding:55px 0; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:24px; }
+    .kicker { color:var(--cyan); font-size:12px; font-weight:800; letter-spacing:1.5px; text-transform:uppercase; }
+    h2 { margin:7px 0 0; font-size:clamp(27px,4vw,38px); letter-spacing:-1.2px; }
+    .section-head p { max-width:430px; color:var(--muted); margin:0; font-size:14px; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .card { min-height:190px; padding:23px; border:1px solid var(--line); border-radius:19px; background:linear-gradient(145deg,rgba(20,32,55,.95),rgba(12,20,37,.94)); transition:transform .2s,border-color .2s,background .2s; }
+    .card:hover { transform:translateY(-4px); border-color:rgba(86,190,255,.45); background:linear-gradient(145deg,rgba(25,44,76,.98),rgba(12,20,37,.96)); }
+    .card-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:22px; }
+    .icon { width:42px; height:42px; display:grid; place-items:center; border-radius:13px; background:rgba(75,141,255,.13); color:#9fc4ff; font-size:20px; }
+    .arrow { color:#7e91b2; font-size:20px; }
+    .card h3 { margin:0 0 5px; font-size:18px; }
+    .card p { margin:0; color:var(--muted); font-size:13px; }
+    .card .open { display:inline-block; margin-top:17px; color:#8fdff0; font-size:13px; font-weight:750; }
+    .feature { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .feature-box { border:1px solid var(--line); border-radius:20px; padding:28px; background:rgba(16,26,45,.7); }
+    .feature-box p { color:var(--muted); margin-bottom:0; }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:20px; }
+    .tag { border:1px solid var(--line); border-radius:999px; padding:7px 11px; color:#c8d6ef; font-size:12px; background:rgba(255,255,255,.025); }
+    .telegram { padding:35px; border:1px solid rgba(75,141,255,.28); border-radius:22px; background:linear-gradient(115deg,rgba(43,91,178,.22),rgba(117,88,210,.14)); display:flex; justify-content:space-between; align-items:center; gap:24px; }
+    .telegram p { color:var(--muted); margin:8px 0 0; }
+    footer { border-top:1px solid var(--line); padding:28px 0; color:#7888a5; font-size:12px; }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; gap:15px; flex-wrap:wrap; }
+    @media (max-width:760px) {
+      .nav { min-height:68px; } nav { gap:13px; } nav a:not(.nav-cta) { display:none; }
+      .hero { padding:72px 0 55px; } h1 { letter-spacing:-2px; }
+      .grid { grid-template-columns:repeat(2,1fr); } .section-head { display:block; } .section-head p { margin-top:10px; }
+      .feature { grid-template-columns:1fr; } .telegram { display:block; padding:25px; } .telegram .button { margin-top:20px; }
+    }
+    @media (max-width:460px) { .wrap { width:min(100% - 28px,1120px); } .grid { grid-template-columns:1fr; } .card { min-height:160px; } .hero p { font-size:16px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="CheatVaultEDU home">
+        <span class="logo">CV</span><span>CheatVaultEDU</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#resources">Resources</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">Open Telegram ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">✦ Your student resource hub</div>
+        <h1>Stay smart.<br><span class="gradient">Score better.</span></h1>
+        <p>Find study resources, quick notes and micro-copy for school, degree and other courses. Choose your category and continue to our Telegram channel.</p>
+        <div class="hero-actions">
+          <a class="button" href="#resources">Explore resources <span>↓</span></a>
+          <a class="button secondary" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">Join Telegram ↗</a>
+        </div>
+        <div class="micro-note">A simple directory to help you find the right study resources.</div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">Resource directory</div><h2>Choose your category</h2></div>
+          <p>Browse the categories below. Each link takes you to the CheatVaultEDU Telegram channel for available resources.</p>
+        </div>
+        <div class="grid">
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">▤</span><span class="arrow">↗</span></div>
+            <h3>SSLC</h3><p>Study resources for SSLC students.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">01</span><span class="arrow">↗</span></div>
+            <h3>Plus One (+1)</h3><p>Notes and revision resources for Plus One.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">02</span><span class="arrow">↗</span></div>
+            <h3>Plus Two (+2)</h3><p>Study materials and revision support for Plus Two.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">◇</span><span class="arrow">↗</span></div>
+            <h3>Degree Courses</h3><p>Resource links for degree-level courses.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">✦</span><span class="arrow">↗</span></div>
+            <h3>Important Questions Micro-Copy</h3><p>Quick revision material focused on important questions.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">▧</span><span class="arrow">↗</span></div>
+            <h3>Quick Notes & Chapter-wise Micro-Copy</h3><p>Short notes and chapter-wise revision resources.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">Aa</span><span class="arrow">↗</span></div>
+            <h3>English & Malayalam</h3><p>Micro-copy and study content in both languages.</p><span class="open">Open resources ↗</span>
+          </a>
+          <a class="card" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">
+            <div class="card-top"><span class="icon">＋</span><span class="arrow">↗</span></div>
+            <h3>Other Courses</h3><p>Explore resources for additional courses.</p><span class="open">Open resources ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap feature">
+        <div class="feature-box">
+          <div class="kicker">About us</div>
+          <h2>Study smarter, one resource at a time.</h2>
+          <p>CheatVaultEDU is a student-focused resource directory designed to make study content easier to discover. Find a category here, then follow the link to our Telegram channel.</p>
+        </div>
+        <div class="feature-box">
+          <div class="kicker">What you'll find</div>
+          <h2>Made for revision</h2>
+          <p>Discover different types of learning and revision resources shared through our channel.</p>
+          <div class="tags">
+            <span class="tag">SSLC</span><span class="tag">Plus One</span><span class="tag">Plus Two</span>
+            <span class="tag">Degree</span><span class="tag">Micro-Copy</span><span class="tag">Quick Notes</span>
+            <span class="tag">English</span><span class="tag">Malayalam</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap telegram">
+        <div><div class="kicker">Stay connected</div><h2>Find your resources on Telegram.</h2><p>Visit the CheatVaultEDU channel for resource posts and updates.</p></div>
+        <a class="button" href="https://t.me/cheatvaultEDU" target="_blank" rel="noopener noreferrer">Visit Telegram ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> CheatVaultEDU. All rights reserved.</span>
+      <span>Stay smart. Score better.</span>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
